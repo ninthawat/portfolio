@@ -1,5 +1,6 @@
 # Ninthawat Marungruang
-### นินท์ฐวัฒน์ มารุ่งเรือง
+
+<p lang="th">นินท์ฐวัฒน์ มารุ่งเรือง</p>
 
 **Systems Analyst | Software Development & MIS Design | Bangkok, Thailand**
 
@@ -32,7 +33,7 @@ Systems Analyst with experience across the SDLC and Agile methodologies, coverin
 ## Professional Experience
 
 ### Systems Analyst — Personal Info Data & Application Security
-**MyAIS Platform** · Bangkok, Thailand · *Mar 2024 – Present*
+**MyAIS Platform** · Bangkok, Thailand · *Mar 2024 – Jun 2026*
 
 - Applied AI to the team's work processes to reduce turnaround time.
 - Designed and configured master data and dynamic settings for RP app data requests on AIS ID, and validated personal data handling.

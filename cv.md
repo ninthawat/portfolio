@@ -1,5 +1,6 @@
 # Ninthawat Marungruang
-### นินท์ฐวัฒน์ มารุ่งเรือง
+
+<p lang="th">นินท์ฐวัฒน์ มารุ่งเรือง</p>
 
 **System Analyst · Mobile & API System Design · Data Governance & PDPA**
 
@@ -23,7 +24,7 @@
 
 ## Work Experience
 
-### System Analyst — [Company]
+### System Analyst — Confidential client
 *Mar 2024 – Jun 2026 · Bangkok*
 
 **Personal Info Data (Design, Solution & Support)**
