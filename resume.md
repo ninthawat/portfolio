@@ -1,7 +1,5 @@
 # Ninthawat Marungruang
 
-<button class="download-btn" onclick="window.print()" aria-label="Download this resume as a PDF">⬇ Download PDF</button>
-
 <p lang="th">นินท์ฐวัฒน์ มารุ่งเรือง</p>
 
 **Systems Analyst | Software Development & MIS Design | Bangkok, Thailand**
